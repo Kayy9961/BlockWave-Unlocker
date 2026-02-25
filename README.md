@@ -1,5 +1,5 @@
 # 🔓 BlockWave Unlocker
-
+<img width="609" height="546" alt="Captura de pantalla 2026-02-25 022151" src="https://github.com/user-attachments/assets/f44b1b3c-a079-4dc1-9346-e242049a862b" />
 Simple GUI tool to unblock all your blocked Roblox users at once, safely and automatically.
 
 ## Features
